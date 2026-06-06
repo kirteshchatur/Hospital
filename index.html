@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>City Care Hospital</h1>
+        <p>Your Health, Our Priority</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Patient Registration</h2>
+
+            <form id="registerForm">
+                <input type="text" name="fullname" placeholder="Full Name" required>
+
+                <input type="number" name="age" placeholder="Age" required>
+
+                <select name="gender" required>
+                    <option value="">Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+
+                <input type="text" name="phone" placeholder="Phone Number" required>
+
+                <textarea name="address" placeholder="Address" required></textarea>
+
+                <button type="submit">Register</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Book Appointment</h2>
+
+            <form id="appointmentForm">
+
+    <input
+        type="text"
+        id="patientname"
+        placeholder="Patient Name"
+        required>
+
+    <select id="doctor" required>
+        <option value="">Select Doctor</option>
+        <option>Dr. KIRTESH - Cardiologist</option>
+        <option>Dr. SADHANA - Dentist</option>
+        <option>Dr. ANUJ - Neurologist</option>
+        <option>Dr. CHATUR - Orthopedic</option>
+    </select>
+
+    <input
+        type="date"
+        id="date"
+        required>
+
+    <button type="submit">
+        Book Appointment
+    </button>
+
+</form>
+        </div>
+<a href="admin.html">
+    <button type="button">Open Admin Panel</button>
+</a>
+    </div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
